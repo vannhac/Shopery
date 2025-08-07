@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Link  font style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap"
+      rel="stylesheet"
+    />
+    <!-- link FontAwesome -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+      integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <!-- Link Favicon -->
+    <link
+      rel="apple-touch-icon"
+      sizes="57x57"
+      href="./fal/apple-icon-57x57.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="60x60"
+      href="./fal/apple-icon-60x60.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="72x72"
+      href="./fal/apple-icon-72x72.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="76x76"
+      href="./fal/apple-icon-76x76.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="114x114"
+      href="./fal/apple-icon-114x114.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="120x120"
+      href="./fal/apple-icon-120x120.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="144x144"
+      href="./fal/apple-icon-144x144.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="152x152"
+      href="./fal/apple-icon-152x152.png"
+    />
+    <link
+      rel="apple-touch-icon"
+      sizes="180x180"
+      href="./fal/apple-icon-180x180.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="192x192"
+      href="./fal/android-icon-192x192.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="32x32"
+      href="./fal/favicon-32x32.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="96x96"
+      href="./fal/favicon-96x96.png"
+    />
+    <link
+      rel="icon"
+      type="image/png"
+      sizes="16x16"
+      href="./fal/favicon-16x16.png"
+    />
+    <link rel="manifest" href="./fal/manifest.json" />
+    <meta name="msapplication-TileColor" content="#ffffff" />
+    <meta name="msapplication-TileImage" content="./fal/ms-icon-144x144.png" />
+    <meta name="theme-color" content="#ffffff" />
+    <!-- Reset css -->
+    <link rel="stylesheet" href="./assets/reset.css" />
+    <!-- style -->
+    <link rel="stylesheet" href="./assets/style.css" />
+    <!-- responsive -->
+    <link rel="stylesheet" href="./assets/responsive.css" />
+    <title>Shopery</title>
+  </head>
+  <body>
+    <!-- Header -->
+    <header class="header">
+      <div class="main-content">
+        <section class="header__topbar">
+          <div class="topbar__left">
+            <p class="topbar__address">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="header__icon"
+                viewBox="0 0 640 640"
+              >
+                <path
+                  d="M128 252.6C128 148.4 214 64 320 64C426 64 512 148.4 512 252.6C512 371.9 391.8 514.9 341.6 569.4C329.8 582.2 310.1 582.2 298.3 569.4C248.1 514.9 127.9 371.9 127.9 252.6zM320 320C355.3 320 384 291.3 384 256C384 220.7 355.3 192 320 192C284.7 192 256 220.7 256 256C256 291.3 284.7 320 320 320z"
+                />
+              </svg>
+              Store Location: Lincoln- 344, Illinois, Chicago, USA
+            </p>
+          </div>
+          <div class="topbar__right">
+            <div class="topbar__edit">
+              <span class="top__langueges hover">Eng </span>
+              <span class="top__money hover">USD </span>
+            </div>
+            <div class="topbar__login">
+              <button class="header__signin hover">Sign In</button>
+              <span>/</span>
+              <button class="header__signup hover">Sign Up</button>
+            </div>
+          </div>
+        </section>
+        <section class="header__main">
+           <!-- Mobile nav -->
+    <div class="nav--mobile">
+      <input type="checkbox" name="menu--check" id="menu--check" hidden />
+      <label for="menu--check" class="icon__nav"
+        ><i class="fa-solid fa-list"></i
+      ></label>
+      <ul class="list--mobile"></ul>
+
+      <!-- list -->
+    </div>
+          <img src="./img/Logo.svg" alt="" class="header__logo" />
+          <form id="search">
+            <button class="search__icon">
+              <i class="fa-solid fa-magnifying-glass"></i>
+            </button>
+            <input
+              type="text"
+              name="search"
+              id="input__search"
+              placeholder="Search"
+            />
+            <button class="search__btn">Search</button>
+          </form>
+          <div class="header__interact">
+            <span class="love__icon"><i class="fa-regular fa-heart"></i></span>
+            <div class="header_cart">
+              <span class="cart__icon">
+                <span class="cart__count">2</span>
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 640">
+                  <path
+                    d="M240 128L240 192L400 192L400 128C400 83.8 364.2 48 320 48C275.8 48 240 83.8 240 128zM224 208L144 208C126.3 208 112 222.3 112 240L112 448C112 492.2 147.8 528 192 528L448 528C492.2 528 528 492.2 528 448L528 240C528 222.3 513.7 208 496 208L416 208L416 280C416 284.4 412.4 288 408 288C403.6 288 400 284.4 400 280L400 208L240 208L240 280C240 284.4 236.4 288 232 288C227.6 288 224 284.4 224 280L224 208zM224 192L224 128C224 75 267 32 320 32C373 32 416 75 416 128L416 192L496 192C522.5 192 544 213.5 544 240L544 448C544 501 501 544 448 544L192 544C139 544 96 501 96 448L96 240C96 213.5 117.5 192 144 192L224 192z"
+                  />
+                </svg>
+              </span>
+              <div class="cart__info">
+                <p class="desc cart_desc">Shopping cart:</p>
+                <p class="heading--lv2">$57.00</p>
+              </div>
+            </div>
+          </div>
+          <div class="header__interact--mobile">
+            <span class="interact__icon"><i class="fa-solid fa-magnifying-glass"></i></span>
+            <span class="interact__icon "><i class="fa-regular fa-heart"></i></span>
+            <span class="interact__icon cart-mobile">
+              <i class="fa-solid fa-bag-shopping"></i> 
+              <span class="cart__count">2</span>
+            </span>
+            <span class="interact__icon"><i class="fa-regular fa-user"></i></span>
+          </div>
+        </section>
+      </div>
+      <span class="header__bar"></span>
+    </header>
+    <!-- nav -->
+    <nav class="header__nav">
+      <nav class="nav__content main-content">
+        <ul class="nav__list js-nav__list">
+          <li class="nav__item">
+            <a href="#!" class="nav__link active hover"
+              >Home <i class="fa-solid fa-angle-down ml-4"></i
+            ></a>
+          </li>
+          <li class="nav__item">
+            <a href="#!" class="nav__link hover"
+              >Shop<i class="fa-solid fa-angle-down ml-4"></i
+            ></a>
+          </li>
+          <li class="nav__item">
+            <a href="#!" class="nav__link hover"
+              >Pages<i class="fa-solid fa-angle-down ml-4"></i
+            ></a>
+          </li>
+          <li class="nav__item">
+            <a href="#!" class="nav__link hover"
+              >Blog<i class="fa-solid fa-angle-down ml-4"></i
+            ></a>
+          </li>
+          <li class="nav__item">
+            <a href="#!" class="nav__link hover">About Us</a>
+          </li>
+          <li class="nav__item">
+            <a href="#!" class="nav__link hover">Contact Us</a>
+          </li>
+        </ul>
+        <p class="nav__contact">
+          <span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              viewBox="0 0 576 512"
+              class="contact__icon"
+            >
+              <path
+                d="M344-32c128.1 0 232 103.9 232 232 0 13.3-10.7 24-24 24s-24-10.7-24-24c0-101.6-82.4-184-184-184-13.3 0-24-10.7-24-24s10.7-24 24-24zm8 192a32 32 0 1 1 0 64 32 32 0 1 1 0-64zM320 88c0-13.3 10.7-24 24-24 75.1 0 136 60.9 136 136 0 13.3-10.7 24-24 24s-24-10.7-24-24c0-48.6-39.4-88-88-88-13.3 0-24-10.7-24-24zM144.1 1.4c19.7-5.4 40.3 4.7 48.1 23.5l40.5 97.3c6.9 16.5 2.1 35.6-11.8 47l-44.1 36.1c32.5 71.6 89 130 159.3 164.9L374.7 323c11.3-13.9 30.4-18.6 47-11.8L519 351.8c18.8 7.8 28.9 28.4 23.5 48.1l-1.5 5.5C523.4 470.1 460.9 525.3 384.6 509.2 209.6 472.1 71.9 334.4 34.8 159.4 18.7 83.1 73.9 20.6 138.5 2.9l5.5-1.5z"
+              />
+            </svg>
+          </span>
+          (219) 555-0114
+        </p>
+      </nav>
+    </nav>
+   
+    <!-- hero -->
+    <section class="hero main-content">
+      <div class="hero__top">
+        <div class="hero__box1">
+          <div class="hero__content">
+            <h1 class="heading--lv1">Fresh & Healthy Organic Food</h1>
+            <div class="hero__info">
+              <h3 class="hero__heading">
+                Sale up to <span class="hero__sale">30% OFF</span>
+              </h3>
+              <p class="desc mt-8">Free shipping on all your order.</p>
+            </div>
+            <button class="btn hero__btn">
+              Shop now <i class="fa-solid fa-arrow-right ml-4"></i>
+            </button>
+          </div>
+          <div class="dot__list">
+            <span class="dot">
+
+            </span><span class="dot active">
+              
+            </span><span class="dot">
+
+            </span>
+          </div>
+        </div>
+        <div class="hero__box2">
+          <div class="hero__content">
+            <p class="sub__heading">Summer Sale</p>
+            <h3 class="hero__heading--sale mt-8">75% OFF</h3>
+            <p class="desc">Only Fruit & Vegetable</p>
+            <a  href="#!" class="cta box2__ct2"
+              >Shop now <i class="fa-solid fa-arrow-right ml-4"></i
+            ></a>
+          </div>
+        </div>
+        <div class="hero__box3">
+          <div class="hero__content">
+            <p class="sub__heading">Best Deal</p>
+            <h2 class="hero__heading--product">
+              Special Products Deal of the Month
+            </h2>
+            <a href="#!" class="cta box3__cta"
+              >Shop now <i class="fa-solid fa-arrow-right ml-4"></i
+            ></a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- service -->
+    <section class="hero__bottom main-content">
+      <div class="hero__service">
+        <span class="service__icon">
+          <i class="fa-solid fa-truck-fast"></i>
+        </span>
+        <div class="service__desc">
+          <h3 class="heading--lv2">Free Shipping</h3>
+          <p class="desc">Free shipping on all your order</p>
+        </div>
+      </div>
+      <div class="hero__service">
+        <span class="service__icon">
+          <i class="fa-solid fa-headphones"></i>
+        </span>
+        <div class="service__desc">
+          <h3 class="heading--lv2">Customer Support 24/7</h3>
+          <p class="desc">Instant access to Support</p>
+        </div>
+      </div>
+      <div class="hero__service">
+        <span class="service__icon">
+          <i class="fa-solid fa-bag-shopping"></i>
+        </span>
+        <div class="service__desc">
+          <h3 class="heading--lv2">100% Secure Payment</h3>
+          <p class="desc">We ensure your money is save</p>
+        </div>
+      </div>
+      <div class="hero__service">
+        <span class="service__icon">
+          <i class="fa-solid fa-box-open"></i>
+        </span>
+        <div class="service__desc">
+          <h3 class="heading--lv2">Money-Back Guarantee</h3>
+          <p class="desc">30 Days Money-Back Guarantee</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- main -->
+    <main id="main" >
+      <!-- categories -->
+      <section class="Categories main-content">
+        <div class="Categories__top">
+          <h2 class="heading--lv3">Popular Categories</h2>
+          <a href="#!" class="cta"
+            >View All <i class="fa-solid fa-arrow-right ml-4"></i
+          ></a>
+        </div>
+        <div class="Categories__bottom">
+          <div class="category__item">
+            <img
+              src="./img/categories/fruit.svg"
+              alt=""
+              class="category__img"
+            />
+            <p class="category__name">Fresh Fruit</p>
+          </div>
+          <div class="category__item">
+            <img src="./img/categories/vega.svg" alt="" class="category__img" />
+            <p class="category__name">Fresh Vegetables</p>
+          </div>
+          <div class="category__item">
+            <img src="./img/categories/mear.svg" alt="" class="category__img" />
+            <p class="category__name">Meat & Fish</p>
+          </div>
+          <div class="category__item">
+            <img
+              src="./img/categories/snack.svg"
+              alt=""
+              class="category__img"
+            />
+            <p class="category__name">Snacks</p>
+          </div>
+          <div class="category__item">
+            <img
+              src="./img/categories/Beverages.svg"
+              alt=""
+              class="category__img"
+            />
+            <p class="category__name">Beverages</p>
+          </div>
+          <div class="category__item">
+            <img
+              src="./img/categories/Beauty & Health.svg"
+              alt=""
+              class="category__img"
+            />
+            <p class="category__name">Beauty & Health</p>
+          </div>
+          <div class="category__item">
+            <img
+              src="./img/categories/Bread & Bakery.svg"
+              alt=""
+              class="category__img"
+            />
+            <p class="category__name">Bread & Bakery</p>
+          </div>
+          <div class="category__item">
+            <img
+              src="./img/categories/Baking Needs.svg"
+              alt=""
+              class="category__img"
+            />
+            <p class="category__name">Baking Needs</p>
+          </div>
+          <div class="category__item">
+            <img
+              src="./img/categories/Cooking.svg"
+              alt=""
+              class="category__img"
+            />
+            <p class="category__name">Cooking</p>
+          </div>
+          <div class="category__item">
+            <img
+              src="./img/categories/Diabetic Food.svg"
+              alt=""
+              class="category__img"
+            />
+            <p class="category__name">Diabetic Food</p>
+          </div>
+          <div class="category__item">
+            <img
+              src="./img/categories/Dish Detergents.svg"
+              alt=""
+              class="category__img"
+            />
+            <p class="category__name">Dish Detergents</p>
+          </div>
+          <div class="category__item">
+            <img src="./img/categories/Oil.svg" alt="" class="category__img" />
+            <p class="category__name">Oil</p>
+          </div>
+        </div>
+      </section>
+      <!-- product -->
+      <section class="product main-content">
+        <div class="product__top">
+          <h2 class="heading--lv3">Popular Products</h2>
+          <h2 class="heading--lv3__mobile">Featured Products</h2>
+          <a href="#!" class="cta"
+            >View All <i class="fa-solid fa-arrow-right ml-4"></i
+          ></a>
+          <div class="dot__list">
+            <span class="dot">
+
+            </span><span class="dot active">
+              
+            </span><span class="dot">
+
+            </span>
+          </div>
+        </div>
+        <div class="product__bottom">
+          <section class="product__item dis">
+            <img src="./img/product/apple.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Green Apple</p>
+                <h2 class="heading--lv2">
+                  $14.99<span class="product__dis">$20.99</span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section>
+           <section class="product__item">
+            <img src="./img/product/orage.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Fresh Indian Malta</p>
+                <h2 class="heading--lv2">
+                  $20.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section> 
+
+          <section class="product__item">
+            <img src="./img/product/Chinese cabbage.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Chinese cabbage</p>
+                <h2 class="heading--lv2">
+                 $12.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section> 
+          <section class="product__item">
+            <img src="./img/product/Green Lettuce.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Green Lettuce</p>
+                <h2 class="heading--lv2">
+                  $9.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section> 
+          <section class="product__item">
+            <img src="./img/product/Eggplant.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Eggplant</p>
+                <h2 class="heading--lv2">
+                  $34.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section> 
+          <section class="product__item">
+            <img src="./img/product/Big Potatoes.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Big Potatoes</p>
+                <h2 class="heading--lv2">
+                  $20.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section>
+           <section class="product__item">
+            <img src="./img/product/Corn.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Corn</p>
+                <h2 class="heading--lv2">
+                  $20.00<span class="product__dis">$20.99</span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section> 
+          <section class="product__item">
+            <img src="./img/product/Fresh Cauliflower.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Fresh Cauliflower</p>
+                <h2 class="heading--lv2">
+                  $12.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section>
+           <section class="product__item dis">
+            <img src="./img/product/Green Capsicum.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Green Capsicum</p>
+                <h2 class="heading--lv2">
+                  $9.00<span class="product__dis">$20.99</span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section> 
+          <section class="product__item">
+            <img src="./img/product/Green Chil.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Green Chili</p>
+                <h2 class="heading--lv2">
+                  $34.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section>
+          <section class="product__item mobile">
+            <img src="./img/product/orage.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Fresh Indian Malta</p>
+                <h2 class="heading--lv2">
+                  $20.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section> 
+          <section class="product__item mobile">
+            <img src="./img/product/orage.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Fresh Indian Malta</p>
+                <h2 class="heading--lv2">
+                  $20.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section> 
+        </div>
+        <section class="product__ranking">
+          <div class="product__list">
+            <div class="rank__item">
+              <h3 class="rank__title">Hot Deals</h3>
+              <div class="rank__product">
+                <div class="rank__sub">
+                  <img src="./img/product/apple.svg" alt="" class="rank__img">
+                <div class="rank__info">
+                <p class="rank__desc desc">Green Apple</p>
+                <h2 class="heading--lv2">
+                  $14.99
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="rank__rate"></img>
+              </div>
+                </div>
+                <div class="rank__sub">
+                  <img src="./img/product/Green Lettuce.svg" alt="" class="rank__img">
+                <div class="rank__info">
+                <p class="rank__desc desc">Green Lettuce</p>
+                <h2 class="heading--lv2">
+                  $14.99
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="rank__rate"></img>
+              </div>
+                </div>
+                <div class="rank__sub">
+                  <img src="./img/product/orage.svg" alt="" class="rank__img">
+                <div class="rank__info">
+                <p class="rank__desc desc">Orange</p>
+                <h2 class="heading--lv2">
+                  $14.99
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="rank__rate"></img>
+              </div>
+                </div>
+              
+              </div>
+            </div>
+            <div class="rank__item">
+              <h3 class="rank__title">Best Seller</h3>
+              <div class="rank__product">
+                <div class="rank__sub">
+                  <img src="./img/product/Eggplant.svg" alt="" class="rank__img">
+                <div class="rank__info">
+                <p class="rank__desc desc">Eggplant</p>
+                <h2 class="heading--lv2">
+                  $14.99
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="rank__rate"></img>
+              </div>
+                </div>
+                <div class="rank__sub">
+                  <img src="./img/product/Red Chili.svg" alt="" class="rank__img">
+                <div class="rank__info">
+                <p class="rank__desc desc">Red Chili</p>
+                <h2 class="heading--lv2">
+                  $14.99
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="rank__rate"></img>
+              </div>
+                </div>
+                <div class="rank__sub">
+                  <img src="./img/product/Red Tomatos.svg" alt="" class="rank__img">
+                <div class="rank__info">
+                <p class="rank__desc desc">Red Tomatos</p>
+                <h2 class="heading--lv2">
+                  $14.99
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="rank__rate"></img>
+              </div>
+                </div>
+              
+              </div>
+            </div>
+            <div class="rank__item">
+              <h3 class="rank__title">Top Rated</h3>
+              <div class="rank__product">
+                <div class="rank__sub">
+                  <img src="./img/product/Big Potatoes.svg" alt="" class="rank__img">
+                <div class="rank__info">
+                <p class="rank__desc desc">Big Potatoes</p>
+                <h2 class="heading--lv2">
+                  $14.99
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="rank__rate"></img>
+              </div>
+                </div>
+                <div class="rank__sub">
+                  <img src="./img/product/Corn.svg" alt="" class="rank__img">
+                <div class="rank__info">
+                <p class="rank__desc desc">Corn</p>
+                <h2 class="heading--lv2">
+                  $14.99
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="rank__rate"></img>
+              </div>
+                </div>
+                <div class="rank__sub">
+                  <img src="./img/product/Fresh Cauliflower.svg" alt="" class="rank__img">
+                <div class="rank__info">
+                <p class="rank__desc desc">Fresh Cauliflower</p>
+                <h2 class="heading--lv2">
+                  $14.99
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="rank__rate"></img>
+              </div>
+                </div>
+              
+              </div>
+            </div>
+          </div>
+          <div class="product__banner--mobile">
+            <img src="./img/product/product__img--mobile.svg" alt="" class="product__img--mobile">
+        <a href="#!" class="btn cta__btn">Shop now <i class="fa-solid fa-arrow-right ml-4"></i></a>
+
+          </div>
+        </section>
+      </section>
+      <!-- Top Catergories-mobile -->
+       <section class="cater__mobile">
+          <div class="carter__top">
+            <h2 class="heading--lv3__mobile  text-center">Top Category</h2>
+            <div class="dot__list">
+              <span class="dot">
+  
+              </span><span class="dot active">
+                
+              </span><span class="dot">
+  
+              </span>
+            </div>
+          </div>
+        <div class="cater__container main-content">
+           <span class="move pre flex"><i class="fa-solid fa-angle-left"></i></span>
+           <div class="cater__item--mobile">
+            <img
+              src="./img/categories/Vegetable-mb.svg"
+              alt=""
+              class="cater__img--mobile"
+            />
+            <p class="cater__name--mobile">Vegetables</p>
+            <p class="desc">165 Products</p>
+          </div>
+          <div class="cater__item--mobile">
+            <img
+              src="./img/categories/fruits-mb.svg"
+              alt=""
+              class="cater__img--mobile"
+            />
+            <p class="cater__name--mobile">Fresh Fruit</p>
+            <p class="desc">137 Products</p>
+          </div><div class="cater__item--mobile">
+            <img
+              src="./img/categories/fish-mb.svg"
+              alt=""
+              class="cater__img--mobile"
+            />
+            <p class="cater__name--mobile">River Fish</p>
+            <p class="desc">34 Products</p>
+          </div><div class="cater__item--mobile">
+            <img
+              src="./img/categories/meat-mb.svg"
+              alt=""
+              class="cater__img--mobile"
+            />
+            <p class="cater__name--mobile">Meat</p>
+            <p class="desc">165 Products</p>
+          </div>
+          <div class="cater__item--mobile">
+            <img
+              src="./img/categories/soft-drink 1.svg"
+              alt=""
+              class="cater__img--mobile"
+            />
+            <p class="cater__name--mobile">Water and Drinks</p>
+            <p class="desc">48 Products</p>
+          </div>
+          <div class="cater__item--mobile">
+            <img
+              src="./img/categories/Snacks-mb.svg"
+              alt=""
+              class="cater__img--mobile"
+            />
+            <p class="cater__name--mobile">Snacks</p>
+            <p class="desc">165 Products</p>
+          </div>
+                <span class="move after flex"><i class="fa-solid fa-angle-right"></i></span>
+
+        </div>
+       </section>
+      <!-- cta -->
+      <section class="product__cta main-content">
+       <div class="cta__banner"> 
+        <img src="./img/product/pro_bn1.svg" alt="bn1" class="product__bn"> 
+        <a href="#!" class="btn cta__btn">Shop now <i class="fa-solid fa-arrow-right ml-4"></i></a>
+      </div>
+       <div class="cta__banner"> <img src="./img/product/pro_bn2.svg" alt="bn2" class="product__bn"> <a href="#!" class="btn cta__btn">Shop now <i class="fa-solid fa-arrow-right ml-4"></i></a></div>
+       <div class="cta__banner"> <img src="./img/product/pro_bn3.svg" alt="bn3" class="product__bn"> <a href="#!" class="btn cta__btn">Shop now <i class="fa-solid fa-arrow-right ml-4"></i></a></div>
+      </section>
+      <!-- deal -->
+       <section class="deal">
+        <section class="deal__content main-content">
+           <section class="deal__top flex">
+            <h2 class="heading--lv3">Hot Deals</h2>
+            <a class="cta" href="#!"
+              >View All <i class="fa-solid fa-arrow-right ml-4"></i
+            ></a>
+          </section>
+          <section class="deal__bottom">
+             <div class="product__bottom">
+              <section class="deal__item dis sale">
+                <img src="./img/product/chines ga.svg" alt="" class="deal__img">
+                <div class="deal__interact flex">
+                  <span class="flex deal__love"><i class="fa-regular fa-heart"></i></span>
+                  <button class="btn deal__btn">Add to Cart <i class="fa-solid fa-bag-shopping ml-12"></i></button>
+                  <span class="flex deal__attract"><i class="fa-solid fa-eye"></i></span>
+                </div>
+                  <div class="product__info mt-8">
+                  <p class="product__desc deal__desc desc">Chinese cabbage</p>
+                  <h2 class="heading--lv2 mt-8 deal__heading">
+                    $12.00<span class="product__dis">$24.00</span>
+                  </h2>
+                  <img src="./img/product/ratting__feed.svg" alt="rating" class="product__rate"></img>
+                </div>
+                <div class="deal__countdown">
+                  <p class="desc">Hurry up! Offer ends In:</p>
+                  <div class="countdown__grid">
+                    <div class="countdown__item">
+                      <h3 class="heading--lv2">01</h3>
+                      <p class="desc">Days</p>
+                    </div>
+                    <div class="countdown__item">
+                      <h3 class="heading--lv2">23</h3>
+                      <p class="desc">Hours</p>
+                    </div>
+                    <div class="countdown__item">
+                      <p class="dot">:</p>
+                    </div>
+                    
+                    <div class="countdown__item">
+                      <h3 class="heading--lv2">34</h3>
+                      <p class="desc">Mins</p>
+                    </div>
+                    <div class="countdown__item">
+                      <p class="dot">:</p>
+                    </div>   
+                    <div class="countdown__item">
+                      <h3 class="heading--lv2">57</h3>
+                      <p class="desc">Secs</p>
+                    </div>
+                  </div>
+                </div>
+              </section>
+            
+            
+            <section class="product__item">
+              <img src="./img/product/Chinese cabbage.svg" alt="apple" class="product__img" />
+              <div class="product__content">
+                <div class="product__info">
+                  <p class="product__desc desc">Chinese cabbage</p>
+                  <h2 class="heading--lv2">
+                   $12.00<span class="product__dis"></span>
+                  </h2>
+                  <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+                </div>
+                <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+              </div>
+            </section> 
+            <section class="product__item">
+              <img src="./img/product/Green Lettuce.svg" alt="apple" class="product__img" />
+              <div class="product__content">
+                <div class="product__info">
+                  <p class="product__desc desc">Green Lettuce</p>
+                  <h2 class="heading--lv2">
+                    $9.00<span class="product__dis"></span>
+                  </h2>
+                  <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+                </div>
+                <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+              </div>
+            </section> 
+            <section class="product__item">
+              <img src="./img/product/Eggplant.svg" alt="apple" class="product__img" />
+              <div class="product__content">
+                <div class="product__info">
+                  <p class="product__desc desc">Eggplant</p>
+                  <h2 class="heading--lv2">
+                    $34.00<span class="product__dis"></span>
+                  </h2>
+                  <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+                </div>
+                <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+              </div>
+            </section> 
+            <section class="product__item">
+              <img src="./img/product/Big Potatoes.svg" alt="apple" class="product__img" />
+              <div class="product__content">
+                <div class="product__info">
+                  <p class="product__desc desc">Big Potatoes</p>
+                  <h2 class="heading--lv2">
+                    $20.00<span class="product__dis"></span>
+                  </h2>
+                  <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+                </div>
+                <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+              </div>
+            </section>
+             <section class="product__item">
+              <img src="./img/product/Corn.svg" alt="apple" class="product__img" />
+              <div class="product__content">
+                <div class="product__info">
+                  <p class="product__desc desc">Corn</p>
+                  <h2 class="heading--lv2">
+                    $20.00<span class="product__dis">$20.99</span>
+                  </h2>
+                  <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+                </div>
+                <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+              </div>
+            </section> 
+            <section class="product__item">
+              <img src="./img/product/Fresh Cauliflower.svg" alt="apple" class="product__img" />
+              <div class="product__content">
+                <div class="product__info">
+                  <p class="product__desc desc">Fresh Cauliflower</p>
+                  <h2 class="heading--lv2">
+                    $12.00<span class="product__dis"></span>
+                  </h2>
+                  <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+                </div>
+                <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+              </div>
+            </section>
+             <section class="product__item dis">
+              <img src="./img/product/Green Capsicum.svg" alt="apple" class="product__img" />
+              <div class="product__content">
+                <div class="product__info">
+                  <p class="product__desc desc">Green Capsicum</p>
+                  <h2 class="heading--lv2">
+                    $9.00<span class="product__dis">$20.99</span>
+                  </h2>
+                  <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+                </div>
+                <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+              </div>
+            </section> 
+            <section class="product__item">
+              <img src="./img/product/Green Chil.svg" alt="apple" class="product__img" />
+              <div class="product__content">
+                <div class="product__info">
+                  <p class="product__desc desc">Green Chili</p>
+                  <h2 class="heading--lv2">
+                    $34.00<span class="product__dis"></span>
+                  </h2>
+                  <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+                </div>
+                <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+              </div>
+            </section>
+             <section class="product__item">
+              <img src="./img/product/Red Chili.svg" alt="apple" class="product__img" />
+              <div class="product__content">
+                <div class="product__info">
+                  <p class="product__desc desc">Red Chili</p>
+                  <h2 class="heading--lv2">
+                    $12.00<span class="product__dis"></span>
+                  </h2>
+                  <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+                </div>
+                <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+              </div>
+            </section>
+             <section class="product__item dis">
+              <img src="./img/product/Red Tomatos.svg" alt="apple" class="product__img" />
+              <div class="product__content">
+                <div class="product__info">
+                  <p class="product__desc desc">Red Tomatos</p>
+                  <h2 class="heading--lv2">
+                    $34.00<span class="product__dis">$20.99</span>
+                  </h2>
+                  <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+                </div>
+                <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+              </div>
+            </section>
+             <section class="product__item">
+              <img src="./img/product/Surjapur Mango.svg" alt="apple" class="product__img" />
+              <div class="product__content">
+                <div class="product__info">
+                  <p class="product__desc desc">Surjapur Mango</p>
+                  <h2 class="heading--lv2">
+                    $34.00<span class="product__dis"></span>
+                  </h2>
+                  <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+                </div>
+                <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+              </div>
+            </section>
+          </div>
+          </section>
+        </section>
+       </section>
+       <!-- slider -->
+       <section class="slider main-content">
+       <div class="slider__banner"> 
+        
+        <img src="./img/banner/Discount Bannar.svg" alt="banner" class="slider__bn"> 
+        <a class="btn slider__btn">Shop now <i class="fa-solid fa-arrow-right ml-4"></i>
+        </a>
+      </div>
+
+       </section>
+       <!-- featured product -->
+        <section class="product main-content">
+        <div class="featured__top flex">
+          <h2 class="heading--lv3">Featured Products</h2>
+            <h2 class="heading--lv3__mobile">Newest Products</h2>
+
+          <a href="#!" class="cta"
+            >View All <i class="fa-solid fa-arrow-right ml-4"></i
+          ></a>
+          <div class="dot__list">
+            <span class="dot">
+
+            </span><span class="dot active">
+              
+            </span><span class="dot">
+
+            </span>
+          </div>
+        </div>
+        <div class="featured__bottom">
+          <section class="product__item dis">
+            <img src="./img/product/apple.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Green Apple</p>
+                <h2 class="heading--lv2">
+                  $14.99<span class="product__dis">$20.99</span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section>
+           <section class="product__item">
+            <img src="./img/product/orage.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Fresh Indian Malta</p>
+                <h2 class="heading--lv2">
+                  $20.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section> 
+          <section class="product__item">
+            <img src="./img/product/Chinese cabbage.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Chinese cabbage</p>
+                <h2 class="heading--lv2">
+                 $12.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section> 
+          <section class="product__item">
+            <img src="./img/product/Green Lettuce.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Green Lettuce</p>
+                <h2 class="heading--lv2">
+                  $9.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section> 
+          <section class="product__item none--mobile">
+            <img src="./img/product/Eggplant.svg" alt="apple" class="product__img" />
+            <div class="product__content">
+              <div class="product__info">
+                <p class="product__desc desc">Eggplant</p>
+                <h2 class="heading--lv2">
+                  $34.00<span class="product__dis"></span>
+                </h2>
+                <img src="./img/product/Rating.svg" alt="rating" class="product__rate"></img>
+              </div>
+              <span class="product__cart"><i class="fa-solid fa-bag-shopping"></i></span>
+            </div>
+          </section> 
+
+          
+        </div>
+      </section>
+      <!-- LasTest -->
+       <section class="last main-content">
+        <h2 class="heading--lv3" style="text-align: center;">Latest News</h2>
+        <section class="last__container">
+          <div class="last__item">
+            <div class="last__row">
+              <img src="./img/news/new1.svg" alt="new1" class="last__img">
+              <span class="last__cal"><h3 class="heading--lv2">18</h3> <p class="desc">NOV</p></span>
+            </div>
+            <div class="last__content ">
+              <div class="feedback">
+                <span class="feedback--sub"> <i class="fa-solid fa-tag mr4"></i> Food </span>
+                <span class="feedback--sub"><i class="fa-solid fa-user mr4"></i> By Admin</span>
+                <span class="feedback--sub"><i class="fa-solid fa-message mr4"></i> 65 Comments</span>
+              </div>
+              <h3 class="feedback__title">Curabitur porttitor orci eget neque accumsan venenatis. Nunc fermentum.</h3>
+              <a href="" class="cta feedback__cta">Read more <i class="fa-solid fa-arrow-right ml-4"></i></a>
+            </div>
+          </div>
+          <div class="last__item">
+            <div class="last__row">
+              <img src="./img/news/new2.svg" alt="new2" class="last__img">
+              <span class="last__cal"><h3 class="heading--lv2">29</h3> <p class="desc">JAN</p></span>
+            </div>
+            <div class="last__content">
+              <div class="feedback">
+                <span class="feedback--sub"> <i class="fa-solid fa-tag mr4"></i> Food </span>
+                <span class="feedback--sub"><i class="fa-solid fa-user mr4"></i> By Admin</span>
+                <span class="feedback--sub"><i class="fa-solid fa-message mr4"></i> 65 Comments</span>
+              </div>
+              <h3 class="feedback__title">Eget lobortis lorem lacinia. Vivamus pharetra semper,</h3>
+              <a href="" class="cta feedback__cta">Read more <i class="fa-solid fa-arrow-right ml-4"></i></a>
+            </div>
+          </div>
+          <div class="last__item">
+            <div class="last__row">
+              <img src="./img/news/new3.svg" alt="new3" class="last__img">
+              <span class="last__cal"><h3 class="heading--lv2">21</h3> <p class="desc">FEB</p></span>
+            </div>
+            <div class="last__content">
+              <div class="feedback">
+                <span class="feedback--sub"> <i class="fa-solid fa-tag mr4"></i> Food </span>
+                <span class="feedback--sub"><i class="fa-solid fa-user mr4"></i> By Admin</span>
+                <span class="feedback--sub"><i class="fa-solid fa-message mr4"></i> 65 Comments</span>
+              </div>
+              <h3 class="feedback__title">Maecenas blandit risus elementum mauris malesuada.</h3>
+              <a href="" class="cta feedback__cta">Read more <i class="fa-solid fa-arrow-right ml-4"></i></a>
+            </div>
+          </div>
+        </section>
+       </section>
+       <!-- Client -->
+        <section class="Client">
+         <div class="main-content">
+            <div class="client__top flex">
+              <h2 class="heading--lv3">Client Testimonials</h2>
+              <h2 class="heading--lv3__mobile">Client Testimonials</h2>
+              <div class="client__move">
+                <span class="pre flex move"><i class="fa-solid fa-angle-left"></i></span>
+                <span class="after flex move"><i class="fa-solid fa-angle-right"></i></span>
+              </div>
+              <div class="dot__list">
+            <span class="dot">
+
+            </span><span class="dot active">
+              
+            </span><span class="dot">
+
+            </span>
+          </div>
+            </div>
+            <div class="client__content">
+              <div class="dot__list">
+            <span class="dot">
+
+            </span><span class="dot active">
+              
+            </span><span class="dot">
+
+            </span>
+          </div>
+              <div class="client__item">
+                <img src="./img/client/phay.svg" alt="comma" class="comma">
+                <p class="client__desc">Pellentesque eu nibh eget mauris congue mattis mattis nec tellus. Phasellus imperdiet elit eu magna dictum, bibendum cursus velit sodales. Donec sed neque eget</p>
+                <div class="client__user">
+                  <div class="client__user--info">
+                    <img src="./img/client/cus1.svg" alt="cus1" class="client__img">
+                    <div class="user__name">
+                      <strong>  Robert Fox</strong> 
+                      <p class="desc">Customer</p>
+                   
+                    </div>
+                  </div>
+                  <img src="./img/client/fivestar.svg" alt="" class="client__rate">
+                </div>
+              </div>
+              <div class="client__item">
+                <img src="./img/client/phay.svg" alt="comma" class="comma">
+                <p class="client__desc">Pellentesque eu nibh eget mauris congue mattis mattis nec tellus. Phasellus imperdiet elit eu magna dictum, bibendum cursus velit sodales. Donec sed neque eget</p>
+                <div class="client__user">
+                 <div class="client__user--info">
+                    <img src="./img/client/cus2.svg" alt="cus1" class="client__img">
+                    <div class="user__name">
+                      <strong>  Dianne Russell</strong> 
+                      <p class="desc">Customer</p>
+              
+                    </div>
+                 </div>
+                  <img src="./img/client/fivestar.svg" alt="" class="client__rate">
+                </div>
+              </div>
+              <div class="client__item">
+                <img src="./img/client/phay.svg" alt="comma" class="comma">
+                <p class="client__desc">Pellentesque eu nibh eget mauris congue mattis mattis nec tellus. Phasellus imperdiet elit eu magna dictum, bibendum cursus velit sodales. Donec sed neque eget</p>
+                <div class="client__user">
+                 <div class="client__user--info">
+                    <img src="./img/client/cus3.svg" alt="cus1" class="client__img">
+                    <div class="user__name">
+                      <strong>  Eleanor Pena</strong>
+                      <p class="desc"> Customer</p>
+                    </div>
+                 </div>
+                  <img src="./img/client/fivestar.svg" alt="" class="client__rate">
+                </div>
+              </div>
+            </div>
+         </div>
+        </section>
+        <!-- brand -->
+         <section class="brand">
+          <section class="main-content">
+            <div class="brand__container">
+              <div class="brand__item"><img src="./img/brand/Vector.svg" alt="" class="brand__img"></div>
+              <div class="brand__item"><img src="./img/brand/mango-1.svg" alt="steps" class="brand__img"></div>
+              <div class="brand__item"><img src="./img/brand/Group.svg" alt="" class="brand__img"></div>
+              <div class="brand__item"><img src="./img/brand/food2.svg" alt="" class="brand__img"></div>
+              <div class="brand__item"><img src="./img/brand/bookoff-corporation-logo.svg" alt="" class="brand__img"></div>
+              <div class="brand__item"><img src="./img/brand/gseri.svg" alt="" class="brand__img"></div>
+            </div>
+          </section>
+         </section>
+         <!-- ins -->
+         <section class="ins main-content">
+          <h2 class="heading--lv3 text-center">Follow us on Instagram</h2>
+          <h2 class="heading--lv3__mobile">Follow us on Instagram</h2>
+
+          <div class="ins__container">
+              <div class="ins__item"><img src="./img/ins/ins1.svg" alt="in1" class="ins__img"> <span class="ins__icon"><i class="fa-brands fa-instagram"></i></span></div>
+              <div class="ins__item"><img src="./img/ins/ins2.svg" alt="in2" class="ins__img"> <span class="ins__icon"><i class="fa-brands fa-instagram"></i></span></div>
+              <div class="ins__item"><img src="./img/ins/ins3.svg" alt="ins3" class="ins__img"> <span class="ins__icon"><i class="fa-brands fa-instagram"></i></span></div>
+              <div class="ins__item"><img src="./img/ins/ins4.svg" alt="ins4" class="ins__img"> <span class="ins__icon"><i class="fa-brands fa-instagram"></i></span></div>
+              <div class="ins__item"><img src="./img/ins/ins5.svg" alt="ins5" class="ins__img"> <span class="ins__icon"><i class="fa-brands fa-instagram"></i></span></div>
+              <div class="ins__item"><img src="./img/ins/ins6.svg" alt="ins6" class="ins__img"> <span class="ins__icon"><i class="fa-brands fa-instagram"></i></span></div>
+            </div>
+         </section>
+          <!-- sub -->
+         <section class="sub">
+           <section class="sub__container main-content">
+           <img src="./img/Logo.svg" alt="" class="sub__logo-mobile">
+            <div class="sub__left">
+              <h3 class="sub__heading">Subcribe our Newsletter</h3>
+                        <h2 class="heading--lv3__mobile">Subcribe our Newsletter</h2>
+                        <p class="desc__mobile desc">Pellentesque eu nibh eget mauris congue mattis matti.</p>
+
+              <p class="desc sub__pc ">Pellentesque eu nibh eget mauris congue mattis mattis nec tellus. Phasellus imperdiet elit eu magna.</p>
+  
+            </div>
+            <section class="sub__contact">
+              <form action="" class="sub__form">
+                <input type="email" name="" id="sub__email" placeholder="Your email address">
+                <button class="sub__btn btn">Subscribe</button>
+              </form>
+              <div class="sub__social">
+                <a href=""><span class="sub__icon"><i class="fa-brands fa-facebook-f"></i></span></a>
+                <a href=""><span class="sub__icon"><i class="fa-brands fa-twitter"></i></span></a>
+                <a href=""><span class="sub__icon"><i class="fa-brands fa-pinterest-p"></i></span></a>
+                <a href=""><span class="sub__icon"><i class="fa-brands fa-instagram"></i></span></a>
+              </div>
+            </section>
+           </section>
+         </section>
+    </main>
+    <!-- Footer -->
+<footer id="footer">
+  <div class="footer__container main-content">
+
+    <div class="footer__left">
+      <img src="./img/Logo__footer(1).svg" alt="logo" class="footer__logo">
+      <p class="heading--lv3__mobile">About Shopery</p>
+      <p class="desc">Morbi cursus porttitor enim lobortis molestie. Duis gravida turpis dui, eget bibendum magna congue nec.</p>
+      <div class="footer__box">
+        <span class="footer__contact">(219) 555-0114</span>
+        <p class="desc">or</p>
+        <span class="footer__contact">Proxy@gmail.com</span>
+      </div>
+    </div>
+    <div class="footer__right">
+      <div class="footer__item">
+        <p class="footer__heading">My Account</p>
+        <ul>
+          <li class="footer_list">My Account</li>
+          <li class="footer_list">Order History</li>
+          <li class="footer_list">Shoping Cart</li>
+          <li class="footer_list">Wishlist</li>
+        </ul>
+      </div>
+      <div class="footer__item">
+        <p class="footer__heading">Helps</p>
+        <ul>
+          <li class="footer_list">            Contact
+          </li>
+          <li class="footer_list">
+Faqs
+          </li>
+          <li class="footer_list">
+Terms & Condition
+
+          </li>
+          <li class="footer_list">
+Privacy Policy
+
+          </li>
+        </ul>
+      </div>
+
+      
+
+
+
+      <div class="footer__item">
+        <p class="footer__heading">
+          Proxy
+        </p>
+        <ul>
+          <li class="footer_list">
+            
+            About
+          </li>
+          <li class="footer_list">
+            Shop
+          </li>
+          <li class="footer_list">
+            Product
+          </li>
+          <li class="footer_list">Track Order
+          </li>
+        </ul>
+      </div>
+      <div class="footer__item none">
+        <p class="footer__heading">
+             Categories
+        </p>
+        <ul>
+          <li class="footer_list">
+            Fruit & Vegetables
+          </li>
+          <li class="footer_list">
+            Meat & Fish
+          </li>
+          <li class="footer_list">Bread & Bakery
+          </li>
+          <li class="footer_list">
+            Beauty & Health
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__download">
+      <h3 class="heading--lv3__mobile">Download our Mobile App</h3>
+      <div class="down__app">
+        <img src="./img/footter/App Store--mb.svg" alt="App Store" class="down__img">
+        <img src="./img/footter/Google Play--mb.svg" alt="Google Play" class="down__img">
+      </div>
+    </div>
+  </div>
+  <section class="copyright main-content">
+    <p class="desc">Ecobazar eCommerce © 2021. All Rights Reserved</p>
+    <div class="copy__atm">
+      <img src="./img/footter/applepay.svg" alt="" class="copy__img">
+      <img src="./img/footter/visa.svg" alt="" class="copy__img">
+      <img src="./img/footter/discover.svg" alt="" class="copy__img">
+      <img src="./img/footter/Mastercard.svg" alt="" class="copy__img">
+      <img src="./img/footter/Cart.svg" alt="" class="copy__img">
+    </div>
+  </section>
+</footer>
+    <!-- link js -->
+    <script src="./main.js"></script>
+  </body>
+</html>
